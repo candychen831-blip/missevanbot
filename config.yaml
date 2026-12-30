@@ -1,0 +1,18 @@
+log: "data/missevan.log"
+level: "info"
+
+redis:
+  host: "填入Northflank的Redis主機"
+  passwd: "填入Northflank的Redis密碼"
+  db: 0
+
+push:
+  bark: ""
+
+admin: 23793099
+
+rooms:
+  - id: 869256156
+    alias: "猫耳小助手"
+    enable: true
+    watch: true
